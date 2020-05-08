@@ -25,6 +25,9 @@ Center      (  492571.750, 6134764.950) (111d 7' 1.82"W, 55d21'32.95"N)
 **Max X, Y:**  493311.831, 6137848.003
 
 
+**SPLIT: 7622 images of 1200x1200 and PC crops w.r.t. images**
+
+
 # LeafOn:
 
 ### PC:
@@ -45,3 +48,5 @@ Lower Right (  496280.350, 6131806.100) (111d 3'31.08"W, 55d19'57.38"N)
 Center      (  492579.625, 6134740.850) (111d 7' 1.37"W, 55d21'32.17"N)  
 
 **Note: PC and IMG coordinatates are approx. equal.**
+
+**SPLIT: ~12000 images of 1200x1200 and PC crops w.r.t. images**
